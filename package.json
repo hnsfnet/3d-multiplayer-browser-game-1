@@ -1,7 +1,8 @@
 {
     "main": "server.js",
     "scripts": {
-        "start": "node server.js"
+        "start": "node server.js",
+        "test": "node lib/smoketest.js"
     },
     "engines": {
         "node": "9.4.0",
